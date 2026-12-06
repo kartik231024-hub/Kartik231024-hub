@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2CFF&height=220&section=header&text=KARTIK&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2CFF&height=220&section=header&text=KARTIK&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%" alt="KARTIK — header banner"/>
 
 <!-- Animated typing -->
 <a href="https://github.com/kartik231024-hub">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=850&lines=Robotics+%26+Embedded+Systems;ESP32+Developer;AI+%2B+Computer+Vision;Building+Real-World+Projects;Experimenting+%E2%80%A2+Building+%E2%80%A2+Learning" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=850&lines=Robotics+%26+Embedded+Systems;ESP32+Developer;AI+%2B+Computer+Vision;Building+Kanvas+%26+NavEye;Experimenting+%E2%80%A2+Building+%E2%80%A2+Learning" alt="Typing animation — Robotics, ESP32, AI, Kanvas, NavEye"/>
 </a>
 
 <br/>
@@ -19,15 +19,15 @@
 ## ⚡ SYSTEM.INFO
 
 ```text
-┌──────────────────────────────────────────────────────────────┐
-│ KARTIK // ROBOTICS & AI LAB                                 │
-├──────────────────────────────────────────────────────────────┤
-│ Focus      : Robotics • Embedded Systems • AI • Computer Vision │
-│ Platform   : ESP32 • Arduino • Linux                         │
-│ Languages  : C++ • Python                                    │
-│ Interests  : Edge AI • Assistive Tech • Automation           │
-│ Status     : BUILDING                                        │
-└──────────────────────────────────────────────────────────────┘
++------------------------------------------------------------+
+|  KARTIK // ROBOTICS & AI LAB                               |
++------------------------------------------------------------+
+|  Focus     : Robotics - Embedded Systems - AI - Vision     |
+|  Platform  : ESP32 - Arduino - Linux                       |
+|  Languages : C++ - Python - JavaScript                     |
+|  Interests : Edge AI - Assistive Tech - Automation         |
+|  Status    : BUILDING                                      |
++------------------------------------------------------------+
 ```
 
 > I build practical electronics and AI projects that connect the physical world with intelligent software.
@@ -38,7 +38,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,arduino,git,github,vscode,linux&theme=dark" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,arduino,git,github,vscode,linux&theme=dark" alt="Tech stack — C++, Python, JavaScript, Arduino, Git, GitHub, VS Code, Linux"/>
 
 </div>
 
@@ -48,31 +48,32 @@
 
 ### 👁️ NavEye V1 — Your AI Guide Beyond Sight
 
-**NavEye V1** is an ESP32-based assistive device concept combining AI, computer vision and voice interaction to help users understand their surroundings.
+**NavEye V1** is a solo-built, ESP32-S3 + ESP32-CAM assistive device that helps blind and visually impaired users understand their surroundings — running real-time object detection, OCR text reading, face recognition and conversational AI, with one-press SOS alerts, powered by a Gemini backend.
 
 **Core capabilities**
 
-- 🤖 AI-powered visual understanding
+- 🤖 AI-powered real-time object detection
 - 🔎 OCR for signs, labels and documents
 - 🌍 Translation
 - 🧭 Navigation and obstacle guidance
 - 👤 Face recognition
-- 🎙️ Voice interaction
-- 🆘 SOS concept
-- 🔊 AI responses through audio
+- 🎙️ Conversational voice interaction
+- 🆘 One-press SOS alert concept
+- 🔊 Spoken AI responses through audio
 
-**Repository:**  
+**Built end-to-end by one person — firmware, circuit design and 3D-printed enclosure.**
+
 👉 [View NavEye V1](https://github.com/kartik231024-hub/NavEye_V1---Your-AI-Guide-Beyond-Sight)
 
 ---
 
 ## 🔧 OTHER PROJECTS
 
-| Project | What it explores |
+| Project | What it does |
 |---|---|
-| 🤖 [ESP32 Gemini AI](https://github.com/kartik231024-hub/Esp32-gemini-ai-text-to-text-conversation) | ESP32 + Gemini AI conversation |
-| 🔊 [ESP32 TTS](https://github.com/kartik231024-hub/TTS-ON-ESP32-USING-WIT-AI-) | ESP32 + speech/TTS experimentation |
-| 🎨 [Kanvas](https://github.com/kartik231024-hub/Kanvas) | Creative software/project experimentation |
+| 🎨 [Kanvas Studio](https://github.com/kartik231024-hub/Kanvas) | Lightweight Canva-style browser design editor — layers, shapes, editable text, image adjustments, templates, animations, PNG/JPG export, and optional Gemini-powered AI image generation via a local Node.js proxy |
+| 🤖 [ESP32 Gemini AI](https://github.com/kartik231024-hub/Esp32-gemini-ai-text-to-text-conversation) | Turns an ESP32 into a real-time AI chatbot — wired directly to the Google Gemini API |
+| 🔊 [ESP32 TTS](https://github.com/kartik231024-hub/TTS-ON-ESP32-USING-WIT-AI-) | Text-to-speech on ESP32 using Wit.ai, playing through a MAX98357A I2S amplifier |
 
 ---
 
@@ -81,7 +82,6 @@
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=kartik231024-hub&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180" alt="GitHub stats"/>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartik231024-hub&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top languages"/>
 
 <br/>
@@ -133,6 +133,7 @@
  ├── ESP32 + AI systems
  ├── Computer vision
  ├── Assistive technology
+ ├── Kanvas Studio — browser design editor
  └── Embedded hardware
 
 [ NEXT ]
@@ -170,11 +171,11 @@ BUILD AGAIN
 ### CONNECT
 
 <a href="https://github.com/kartik231024-hub">
-  <img src="https://img.shields.io/badge/GitHub-kartik231024--hub-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-kartik231024--hub-181717?style=for-the-badge&logo=github" alt="GitHub — kartik231024-hub"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CFF,100:00F7FF&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CFF,100:00F7FF&height=120&section=footer&animation=twinkling" width="100%" alt="Footer banner"/>
 
 </div>
